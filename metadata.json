@@ -1,0 +1,6 @@
+{
+  "name": "Kefiano Autos",
+  "description": "Kefiano Autos — New & Used Car Deals in Abuja, Nigeria. Independent website redesign concept by AutoLeadWebs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
